@@ -1,0 +1,6 @@
+{
+  "name": "SK Calendar",
+  "description": "Offline triple-calendar app with Shamsi, Qamari, and Gregorian dates, live clock, animated and photo/video backgrounds, Pashto & English languages, Night Mode, and local notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
